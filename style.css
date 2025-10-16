@@ -1,0 +1,17 @@
+.calculator {
+  width: 300px;
+  margin: auto;
+  padding: 20px;
+  background: #f0f0f0;
+  border-radius: 10px;
+  background-color: blueviolet;
+}
+button {
+  width: 60px;
+  height: 60px;
+  font-size: 20px;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  /* padding:2px 2px; */
+}
